@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "files": {
+    "MMAS_Project_Simulation_TH_9m40s.mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "nb_frames": "8700"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "channels": 2,
+          "nb_frames": "27189"
+        }
+      ],
+      "format": {
+        "duration": "580.000000",
+        "size": "13819358"
+      }
+    },
+    "AS_vs_MMAS_Pheromone_30s.mp4": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 650,
+          "nb_frames": "450"
+        }
+      ],
+      "format": {
+        "duration": "30.000000",
+        "size": "4519196"
+      }
+    },
+    "Role_A_Demo_Narration_TH.mp3": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "280.032000",
+        "size": "4480940"
+      }
+    },
+    "Role_B_Demo_Narration_TH.mp3": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "duration": "300.024000",
+        "size": "4800812"
+      }
+    }
+  },
+  "roles_s": {
+    "A": 280,
+    "B": 300
+  },
+  "two_opt_moves": 118,
+  "caption_cues": 194
+}

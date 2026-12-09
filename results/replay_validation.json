@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "engine": "Node VM with DOM/canvas stubs",
+  "browser_visual_check": "Unavailable: local browser socket restriction",
+  "checks": [
+    "seek",
+    "play",
+    "pause",
+    "reset",
+    "tour overlay",
+    "finite drawing coordinates"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "checks": [
+    {
+      "check": "TSPLIB eil51",
+      "status": "PASS",
+      "detail": "Independent all-edge rounding check; optimal tour = 426"
+    },
+    {
+      "check": "TSPLIB berlin52",
+      "status": "PASS",
+      "detail": "Independent all-edge rounding check; optimal tour = 7542"
+    },
+    {
+      "check": "TSPLIB kroA100",
+      "status": "PASS",
+      "detail": "Independent all-edge rounding check; optimal tour = 21282"
+    },
+    {
+      "check": "2-opt eil51",
+      "status": "PASS",
+      "detail": "20 random tours: permutation, non-increase, and full local optimality"
+    },
+    {
+      "check": "2-opt berlin52",
+      "status": "PASS",
+      "detail": "20 random tours: permutation, non-increase, and full local optimality"
+    },
+    {
+      "check": "2-opt kroA100",
+      "status": "PASS",
+      "detail": "20 random tours: permutation, non-increase, and full local optimality"
+    },
+    {
+      "check": "Tour identity",
+      "status": "PASS",
+      "detail": "Rotation/reversal invariant, exact undirected cycle identity"
+    },
+    {
+      "check": "Branching / reset trigger",
+      "status": "PASS",
+      "detail": "Uniform=n-1; two strong neighbors=2; strict <2.05 and >=50"
+    },
+    {
+      "check": "MMAS one contributor",
+      "status": "PASS",
+      "detail": "Exactly n undirected edges; global-best only at iteration 10"
+    },
+    {
+      "check": "Bounds on small n",
+      "status": "PASS",
+      "detail": "tau_min clamped to tau_max for n=3"
+    },
+    {
+      "check": "AS independent formula reference",
+      "status": "PASS",
+      "detail": "Seeds 0 and 1 match 8 complete iterations; course equivalence UNVERIFIED"
+    },
+    {
+      "check": "End-to-end invariants",
+      "status": "PASS",
+      "detail": "All 4 variants: repeatability, budget, monotone best, independent snapshots, bounds"
+    },
+    {
+      "check": "2-opt crossing demo",
+      "status": "PASS",
+      "detail": "Crossed square 482 -> 400, two crossing edges removed"
+    }
+  ],
+  "passed": 13,
+  "failed": 0,
+  "course_equivalence": "UNVERIFIED: original course Colab not attached"
+}

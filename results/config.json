@@ -1,0 +1,47 @@
+{
+  "iterations": 1000,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "variants": [
+    "AS",
+    "AS+2opt",
+    "MMAS",
+    "MMAS+2opt",
+    "AS_beta2"
+  ],
+  "instances": [
+    "eil51",
+    "berlin52",
+    "kroA100"
+  ],
+  "source_sha256": "3672707e82b5576f17d5df9f8b99004cbdd80f7a9378e8f05240fad3c976495f",
+  "budget": "m=n, all iterations, no optimum-based early stopping",
+  "timing": "sequential wall time, warmed JIT, includes metrics, excludes files/plots",
+  "distinct_definition": "raw constructed tours before LS, canonical undirected edge cycles",
+  "average_definition": "raw constructed ant lengths before LS",
+  "rho_definition": "evaporation",
+  "as_tau_initial": 1.0,
+  "restart_bf_threshold": 2.05,
+  "restart_patience": 50,
+  "lambda": 0.05
+}

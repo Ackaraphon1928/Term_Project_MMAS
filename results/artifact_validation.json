@@ -1,0 +1,38 @@
+{
+  "measured_runs": 300,
+  "main_runs": 240,
+  "control_runs": 60,
+  "iterations_per_run": 1000,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "checks": [
+    "CSV grid unique and complete",
+    "budgets match",
+    "all saved tours valid and correct length",
+    "histories monotone and complete",
+    "all gaps nonnegative",
+    "all pheromone bounds satisfied",
+    "reset counts and branching jumps consistent"
+  ],
+  "result": "PASS"
+}

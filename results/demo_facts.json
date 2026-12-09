@@ -1,0 +1,10 @@
+{
+  "demo_seed": 0,
+  "demo_instance": "kroA100",
+  "first_reset_iteration": 830,
+  "demo_mmas_resets": 171,
+  "as_main_min_distinct": 97,
+  "as_alpha5_first_single_tour_iteration": null,
+  "two_opt_before": 27535,
+  "two_opt_after": 8251
+}
