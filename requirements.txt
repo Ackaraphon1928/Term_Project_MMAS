@@ -1,0 +1,12 @@
+numpy>=1.24
+numba>=0.60
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+tsplib95==0.7.1
+nbformat>=5.9
+nbclient>=0.9
+ipykernel>=6.0
+reportlab>=4.0
+Pillow>=10.0
+edge-tts>=7.0

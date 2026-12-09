@@ -1,0 +1,12 @@
+numpy==2.3.5
+numba==0.68.1
+scipy==1.17.0
+pandas==2.2.3
+matplotlib==3.10.8
+tsplib95==0.7.1
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0
+reportlab==4.4.9
+Pillow==13.0.0
+edge-tts==7.3.1
