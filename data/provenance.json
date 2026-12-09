@@ -1,0 +1,38 @@
+[
+  {
+    "file": "eil51.tsp",
+    "url": "https://raw.githubusercontent.com/coin-or/jorlib/master/jorlib-core/src/test/resources/tspLib/tsp/eil51.tsp",
+    "bytes": 579,
+    "sha256": "66c05ad077ffd64d5778e358bbd16be049f8c8ae880cbd24f034487331d1ccce"
+  },
+  {
+    "file": "eil51.opt.tour",
+    "url": "https://raw.githubusercontent.com/coin-or/jorlib/master/jorlib-core/src/test/resources/tspLib/tsp/eil51.opt.tour",
+    "bytes": 257,
+    "sha256": "fb84e8aba84b163b782d60bc5a6d3d402bccf5d5d77355d03b4713044617c8fc"
+  },
+  {
+    "file": "berlin52.tsp",
+    "url": "https://raw.githubusercontent.com/coin-or/jorlib/master/jorlib-core/src/test/resources/tspLib/tsp/berlin52.tsp",
+    "bytes": 916,
+    "sha256": "8496a5838133e3c3eb25a9fa8893b1ac302593fc8dc325350643a0cabd8abadc"
+  },
+  {
+    "file": "berlin52.opt.tour",
+    "url": "https://raw.githubusercontent.com/coin-or/jorlib/master/jorlib-core/src/test/resources/tspLib/tsp/berlin52.opt.tour",
+    "bytes": 219,
+    "sha256": "8f3915f397dcdbf9f07bd570fc41faa7e9b3d27391537f048164b2f937d1ccc9"
+  },
+  {
+    "file": "kroA100.tsp",
+    "url": "https://raw.githubusercontent.com/coin-or/jorlib/master/jorlib-core/src/test/resources/tspLib/tsp/kroA100.tsp",
+    "bytes": 1345,
+    "sha256": "e103100c1cf31dfc06be95a9d04011b5a8753bb65a3339594ca34404e574bdf5"
+  },
+  {
+    "file": "kroA100.opt.tour",
+    "url": "https://raw.githubusercontent.com/coin-or/jorlib/master/jorlib-core/src/test/resources/tspLib/tsp/kroA100.opt.tour",
+    "bytes": 409,
+    "sha256": "65499d540c5aa7e90750065a5c6ff82f9774f284facf9d29af0146bce4332dd1"
+  }
+]
